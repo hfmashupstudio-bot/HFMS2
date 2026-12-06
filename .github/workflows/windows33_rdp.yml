@@ -1,10 +1,9 @@
-🚀 Windows RDP Complete Setup
-📁 File Path in GitHub Repository:
+Windows RDP Complete Setup
 `.github/workflows/windows\_rdp.yml`
 ---
 💻 Code to Paste Inside `.github/workflows/windows\_rdp.yml`:
 ```yaml
-name: 🚀 High-Speed Windows RDP (Official Azure VM via Tailscale)
+name: High-Speed Windows RDP (Official Azure VM via Tailscale)
 
 on:
   workflow\_dispatch:
